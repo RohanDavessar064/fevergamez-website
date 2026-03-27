@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalog [
+  <!ENTITY DOLLAR "$">
+  <!ENTITY SWITCH "Nintendo Switch 2">
+
+  <!ELEMENT catalog (genre+)>
+  <!ELEMENT genre (game+)>
+  <!ATTLIST genre name CDATA #REQUIRED>
+
+  <!ELEMENT game (name,description,price,tag*,review*,image+,url)>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT description (#PCDATA)>
+  <!ELEMENT price (#PCDATA)>
+  <!ELEMENT tag (#PCDATA)>
+  <!ELEMENT review (#PCDATA)>
+  <!ATTLIST review score CDATA #REQUIRED>
+  <!ELEMENT image (#PCDATA)>
+  <!ELEMENT url (#PCDATA)>
+]>
+<catalog>
+  <genre name="Action-Adventure">
+    <game>
+      <name>Sky Quest: Echo Isles</name>
+      <description>Explore floating islands and glide through colorful skies on &SWITCH;.</description>
+      <price>&DOLLAR;69.95</price>
+      <tag>action</tag>
+      <tag>casual</tag>
+      <review score="5">Joyful exploration and smooth controls.</review>
+      <image>images/adventure1.jpg</image>
+      <url>https://www.nintendo.com/au/switch/</url>
+    </game>
+
+    <game>
+      <name>Metro Dash: Neon Lines</name>
+      <description>A fast-paced runner through glowing streets; chase new personal bests on &SWITCH;.</description>
+      <price>&DOLLAR;49.95</price>
+      <tag>runner</tag>
+      <tag>arcade</tag>
+      <review score="4">Tight, satisfying runs with great replay value.</review>
+      <image>images/adventure2.jpg</image>
+      <url>https://www.nintendo.com/au/switch/</url>
+    </game>
+
+    <game>
+      <name>Ember Cavern</name>
+      <description>Descend into fiery caves and time your jumps perfectly on &SWITCH;.</description>
+      <price>&DOLLAR;59.95</price>
+      <tag>platformer</tag>
+      <tag>combat</tag>
+      <review score="4">Challenging but fair, with striking ambience.</review>
+      <image>images/adventure3.jpg</image>
+      <url>https://www.nintendo.com/au/switch/</url>
+    </game>
+  </genre>
+</catalog>

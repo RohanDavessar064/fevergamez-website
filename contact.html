@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>FeverGamez - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<p>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About Us</a> |
+    <a href="contact.html">Contact</a>
+</p>
+
+<h2>Contact FeverGamez</h2>
+
+<div>
+<form method="POST" action ="https://jkorpela.fi/cgi-bin/echo.cgi">
+
+    <p>
+        <label>Name:
+            <input type="text" name="name" required>
+        </label>
+    </p>
+
+    <p>
+        <label>Email:
+            <input type="email" name="email" required>
+        </label>
+    </p>
+
+    <p>
+        <label>Subject:
+            <input type="text" name="subject" required>
+        </label>
+    </p>
+
+    <p>
+        <label>Message:
+            <textarea name="message" required></textarea>
+        </label>
+    </p>
+
+    <p>Is this message urgent?</p>
+    <p>
+        <label><input type="radio" name="urgent" value="yes" required> Yes</label>
+        <label><input type="radio" name="urgent" value="no"> No</label>
+    </p>
+
+    <p>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+    </p>
+
+</form>
+</div>
+<p>&copy; 2025 Rohan Davessar | Student ID: c3525385 | rohan.davessar@uon.edu.au | Bachelor of Computer Science</p>
+
+</body>
+</html>

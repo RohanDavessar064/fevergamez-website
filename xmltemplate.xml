@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalog [
+  <!ENTITY DOLLAR "$">
+  <!ENTITY SWITCH "Nintendo Switch 2">
+
+  <!ELEMENT catalog (genre+)>
+  <!ELEMENT genre (game+)>
+  <!ATTLIST genre name CDATA #REQUIRED>
+
+  <!ELEMENT game (name,description,price,tag*,review*,image+,url)>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT description (#PCDATA)>
+  <!ELEMENT price (#PCDATA)>
+  <!ELEMENT tag (#PCDATA)>
+  <!ELEMENT review (#PCDATA)>
+  <!ATTLIST review score CDATA #REQUIRED>
+  <!ELEMENT image (#PCDATA)>
+  <!ELEMENT url (#PCDATA)>
+]>
+<catalog>
+  <genre name="Template-Genre">
+    <game>
+      <name>Sample Game</name>
+      <description>This is a sample game entry for &SWITCH;.</description>
+      <price>&DOLLAR;00.00</price>
+      <tag>sample</tag>
+      <review score="5">Example review to validate structure.</review>
+      <image>images/adventure1.jpg</image>
+      <url>https://www.nintendo.com/au/switch/</url>
+    </game>
+  </genre>
+</catalog>

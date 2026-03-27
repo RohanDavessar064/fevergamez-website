@@ -1,0 +1,46 @@
+body {
+    margin-left: 1cm;
+    margin-right: 1cm;
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+    font-size: 18px;
+}
+
+#featured {
+    border: 2px solid black;
+    padding: 10px;
+    background-color: white;
+}
+
+.highlight {
+    color: darkgreen;
+    font-weight: bold;
+}
+
+div {
+    border: 1px dashed black; 
+    padding: 5px;
+    margin: 10px 0;
+}
+
+span {
+    color: red;
+    font-style: italic;
+}
+
+footer, p {
+    font-size: 14px;
+}

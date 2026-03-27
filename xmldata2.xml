@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalog [
+  <!ENTITY DOLLAR "$">
+  <!ENTITY SWITCH "Nintendo Switch 2">
+
+  <!ELEMENT catalog (genre+)>
+  <!ELEMENT genre (game+)>
+  <!ATTLIST genre name CDATA #REQUIRED>
+
+  <!ELEMENT game (name,description,price,tag*,review*,image+,url)>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT description (#PCDATA)>
+  <!ELEMENT price (#PCDATA)>
+  <!ELEMENT tag (#PCDATA)>
+  <!ELEMENT review (#PCDATA)>
+  <!ATTLIST review score CDATA #REQUIRED>
+  <!ELEMENT image (#PCDATA)>
+  <!ELEMENT url (#PCDATA)>
+]>
+<catalog>
+  <genre name="Puzzle & Chill">
+    <game>
+      <name>Blocksmith: Pocket Logic</name>
+      <description>Relaxing logic puzzles in short levels-perfect for quick sessions on &SWITCH;.</description>
+      <price>&DOLLAR;29.95</price>
+      <tag>logic</tag>
+      <tag>casual</tag>
+      <review score="5">Clean puzzles with a cozy feel.</review>
+      <image>images/puzzle1.jpg</image>
+      <url>https://www.nintendo.com/au/switch/</url>
+    </game>
+
+    <game>
+      <name>Meadow Match</name>
+      <description>Swap and match flowers to revive a peaceful meadow on &SWITCH;.</description>
+      <price>&DOLLAR;24.95</price>
+      <tag>match-3</tag>
+      <tag>cozy</tag>
+      <review score="4">Chill soundtrack and satisfying combos.</review>
+      <image>images/puzzle2.jpg</image>
+      <url>https://www.nintendo.com/au/switch/</url>
+    </game>
+
+    <game>
+      <name>Circuit Looper</name>
+      <description>Rotate and connect glowing paths to complete loops in a sleek tech style on &SWITCH;.</description>
+      <price>&DOLLAR;34.95</price>
+      <tag>circuits</tag>
+      <tag>brain-teaser</tag>
+      <review score="4">Smart challenges with a clean look.</review>
+      <image>images/puzzle3.jpg</image>
+      <url>https://www.nintendo.com/au/switch/</url>
+    </game>
+  </genre>
+</catalog>
